@@ -4,42 +4,46 @@ hide:
   - toc
 ---
 
-<div class="manual-hero" markdown>
-<span class="eyebrow">THE DESKTOPRENAMER MANUAL</span>
-
-# A little more room to think.
+# DesktopRenamer Manual
 
 Give your Mac spaces names, move between them with ease, and make every desktop feel like yours.
 
-[Get started :lucide-arrow-right:](getting-started.md){ .md-button .md-button--primary } [Explore the launcher](launcher.md){ .manual-link }
-</div>
+![DesktopRenamer launcher showing spaces and commands](images/product/launcher.png)
 
-<div class="hero-image">
-  <img src="images/product/launcher.png" alt="DesktopRenamer launcher showing spaces and commands">
-</div>
-
-<div class="section-heading" markdown>
-<span class="eyebrow">FIND YOUR WAY</span>
-
-## What would you like to do?
+## Find your way
 
 Start with a small change, or explore everything your spaces can do.
-</div>
 
-<div class="manual-cards" markdown>
+<div class="grid cards" markdown>
 
-[<span class="card-icon">:lucide-pencil-line:</span> **Name your spaces**<br>Turn Desktop 1 into a place with a purpose. <span class="card-arrow">↗</span>](spaces.md)
+-   :lucide-rocket: **Get started**
 
-[<span class="card-icon">:lucide-scan-eye:</span> **See where you are**<br>Make space names visible in Mission Control and on your desktop. <span class="card-arrow">↗</span>](labels.md)
+    Install DesktopRenamer, set up permissions, and name your first space.
 
-[<span class="card-icon">:lucide-command:</span> **Find it in the launcher**<br>Search spaces, windows, and actions from one place. <span class="card-arrow">↗</span>](launcher.md)
+    [Get started](getting-started.md)
 
-[<span class="card-icon">:lucide-move-right:</span> **Move between spaces**<br>Switch desktops and bring windows along with you. <span class="card-arrow">↗</span>](switching.md)
+-   :lucide-pencil-line: **Name your spaces**
 
-</div>
+    Turn Desktop 1 into a place with a purpose.
 
-<div class="help-band" markdown>
-**Just getting started?** Begin with installation and permissions, then give your first space a name.
+    [Organize spaces](spaces.md)
 
-[Set up DesktopRenamer →](getting-started.md)
+-   :lucide-scan-eye: **See where you are**
+
+    Show space names in Mission Control and on your desktop.
+
+    [Explore labels](labels.md)
+
+-   :lucide-command: **Find it in the launcher**
+
+    Search spaces, windows, and actions from one place.
+
+    [Meet the launcher](launcher.md)
+
+-   :lucide-move-right: **Move between spaces**
+
+    Switch desktops and bring windows along with you.
+
+    [Switch and move](switching.md)
+
 </div>

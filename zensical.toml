@@ -12,7 +12,7 @@ nav = [
   { "Make it yours" = [ { "Keyboard shortcuts" = "shortcuts.md" }, { "Settings and widgets" = "settings.md" }, { "Raycast" = "raycast.md" } ] },
   { "Get help" = "troubleshooting.md" },
 ]
-extra_css = ["stylesheets/desktop-renamer.css", "stylesheets/theme-override.css", "stylesheets/manual.css"]
+extra_css = ["stylesheets/desktop-renamer.css", "stylesheets/theme-override.css"]
 
 [project.theme]
 logo = "images/desktoprenamer-icon.webp"

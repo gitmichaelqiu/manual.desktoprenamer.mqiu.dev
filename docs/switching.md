@@ -6,8 +6,6 @@ icon: lucide/move-right
 
 Go straight to the desktop you need, or bring your current window along for the ride.
 
-<div class="action-strip"><span>YOUR CURRENT SPACE</span><strong>Focus</strong><span class="action-arrow">→</span><strong>Studio</strong><span>YOUR NEXT SPACE</span></div>
-
 ## From the menu bar
 
 Click a space in the DesktopRenamer menu to switch to it. Hold ++option++ while choosing a space to move the active window there.
