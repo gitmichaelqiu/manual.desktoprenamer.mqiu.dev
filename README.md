@@ -1,21 +1,8 @@
 # DesktopRenamer Manual
 
-Source for [docs.desktoprenamer.mqiu.dev](https://manual.desktoprenamer.mqiu.dev), built with [Zensical](https://zensical.org/).
+The user manual for [DesktopRenamer](https://desktoprenamer.mqiu.dev/), built with [Zensical](https://zensical.org/).
 
-For users of DesktopRenamer.
+## Develop locally
 
-## Local development
+Install [uv](https://docs.astral.sh/uv/), then run `uv sync` and `uv run zensical serve`. Build the site with `uv run zensical build --strict`.
 
-Install the dependencies defined in `pyproject.toml`, then run:
-
-```bash
-zensical serve
-```
-
-Build the production site with:
-
-```bash
-zensical build --strict
-```
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for documentation and commit conventions.

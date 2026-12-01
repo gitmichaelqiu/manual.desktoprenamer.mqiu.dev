@@ -1,0 +1,52 @@
+[project]
+site_name = "DesktopRenamer Manual"
+site_description = "Make yourself at home in your Mac spaces."
+site_url = "https://manual.desktoprenamer.mqiu.dev/"
+site_author = "Michael Yicheng Qiu"
+copyright = "Copyright &copy; 2026 Michael Y. Qiu"
+nav = [
+  { "Welcome" = "index.md" },
+  { "Get started" = [ { "Installation" = "getting-started.md" }, { "Permissions" = "permissions.md" } ] },
+  { "Your spaces" = [ { "Name and organize" = "spaces.md" }, { "Labels" = "labels.md" }, { "Switch and move" = "switching.md" }, { "Space Lock" = "lock.md" } ] },
+  { "Launcher" = [ { "Meet the launcher" = "launcher.md" }, { "Manage windows" = "windows.md" } ] },
+  { "Make it yours" = [ { "Keyboard shortcuts" = "shortcuts.md" }, { "Settings and widgets" = "settings.md" }, { "Raycast" = "raycast.md" } ] },
+  { "Get help" = "troubleshooting.md" },
+]
+extra_css = ["stylesheets/desktop-renamer.css", "stylesheets/theme-override.css", "stylesheets/manual.css"]
+
+[project.theme]
+logo = "images/desktoprenamer-icon.webp"
+favicon = "images/desktoprenamer-icon.png"
+custom_dir = "overrides"
+features = ["navigation.sections", "navigation.path", "navigation.footer", "navigation.top", "search.suggest", "search.highlight"]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+primary = "indigo"
+accent = "indigo"
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+primary = "indigo"
+accent = "indigo"
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+primary = "indigo"
+accent = "indigo"
+
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+md_in_html = {}
+toc = { permalink = true }
+"pymdownx.details" = {}
+"pymdownx.emoji" = { emoji_generator = "zensical.extensions.emoji.to_svg", emoji_index = "zensical.extensions.emoji.twemoji" }
+"pymdownx.keys" = {}
+"pymdownx.superfences" = {}
