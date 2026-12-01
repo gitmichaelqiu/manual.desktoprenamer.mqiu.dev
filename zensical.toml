@@ -8,6 +8,7 @@ repo_name = "gitmichaelqiu/DesktopRenamer"
 copyright = "Copyright &copy; 2026 Michael Y. Qiu"
 nav = [
   { "DesktopRenamer website" = "https://desktoprenamer.mqiu.dev/" },
+  { "Developer docs" = "https://docs.desktoprenamer.mqiu.dev/" },
   { "Manual home" = "index.md" },
   { "Getting started" = [
     { "Quick start" = "getting-started.md" },
