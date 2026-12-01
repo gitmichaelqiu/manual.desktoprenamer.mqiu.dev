@@ -6,9 +6,15 @@ icon: lucide/command
 
 The launcher puts spaces, windows, and commands within reach. Open it with your configured shortcut, then type to find what you need.
 
-![DesktopRenamer launcher](images/product/launcher.png)
+<div class="grid" markdown>
 
-![Launcher actions for a selected window](images/guides/launcher-actions.png)
+[![DesktopRenamer launcher](images/product/launcher.png)](images/product/launcher.png)
+
+[![Launcher actions for a selected window](images/guides/launcher-actions.png)](images/guides/launcher-actions.png)
+
+</div>
+
+The launcher shows spaces and commands; the Actions menu shows what you can do with a selected item. Select an image to view it at full size.
 
 ## Find and act
 

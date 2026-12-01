@@ -14,10 +14,10 @@ Preview labels show names in Mission Control. Turn them on and adjust their appe
 
 ![Space names displayed over Mission Control desktop previews](images/guides/MissionControl.jpg)
 
-![Settings for preview labels and active space labels](images/guides/labels-settings.png)
-
 ## Active space labels
 
 Active labels identify the space you are using. In **Settings → Labels → Active Space Labels**, choose whether to show them and adjust their appearance. You can also choose to keep active labels visible on the desktop.
+
+![Settings for preview labels and active space labels](images/guides/labels-settings.png)
 
 If labels look out of date after changing displays or full-screen apps, choose **Reload Space Labels** from the menu bar.

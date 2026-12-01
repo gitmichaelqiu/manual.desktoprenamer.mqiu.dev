@@ -16,11 +16,11 @@ A space is a desktop in Mission Control. Give each one a name that makes sense t
 
 ![DesktopRenamer menu showing Rename Current Space](images/guides/menu-bar.png)
 
-![Spaces settings with named desktops and reorder handles](images/guides/spaces-settings.png)
-
 ## Change the order
 
 Open **Settings → Spaces** and drag a desktop row to a new position. You can also use the launcher’s actions to move a space up or down.
+
+![Spaces settings with named desktops and reorder handles](images/guides/spaces-settings.png)
 
 !!! tip "A note about full-screen apps"
     A full-screen app has its own space. Its name comes from the app, so it cannot be renamed or locked like a regular desktop. You can still rearrange it from the launcher.
