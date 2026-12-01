@@ -6,7 +6,7 @@ icon: lucide/settings
 
 Open DesktopRenamer’s settings from the menu bar to tune how the app behaves.
 
-<!-- Screenshot placeholder: Current Settings window and sidebar. -->
+![General settings and the settings sidebar](images/guides/general-settings.png)
 
 ## General
 

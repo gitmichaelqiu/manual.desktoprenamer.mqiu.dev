@@ -14,7 +14,7 @@ Preview labels show names in Mission Control. Turn them on and adjust their appe
 
 ![Space names displayed over Mission Control desktop previews](images/guides/MissionControl.jpg)
 
-<!-- Screenshot placeholder: Labels settings showing preview and active label controls. -->
+![Settings for preview labels and active space labels](images/guides/labels-settings.png)
 
 ## Active space labels
 

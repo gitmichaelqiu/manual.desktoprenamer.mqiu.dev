@@ -13,7 +13,7 @@ Use DesktopRenamer’s gesture override to switch spaces with a three- or four-f
 3. Choose **3 Fingers** or **4 Fingers** under **Gesture type**.
 4. Adjust the threshold to change how far your fingers travel before a switch.
 
-<!-- Screenshot placeholder: Switch settings showing the gesture override and threshold. -->
+![Switch settings showing gesture type and switch distance](images/guides/switch-settings.png)
 
 ## Choose a display
 

@@ -10,9 +10,7 @@ Go straight to the desktop you need, or bring your current window along for the 
 
 Click a space in the DesktopRenamer menu to switch to it. The current space is marked with a check.
 
-![A list of named spaces in an earlier version of the menu bar menu](images/guides/SwitchSpace.jpg)
-
-The menu shown is from an earlier version; the current menu contains additional commands.
+![DesktopRenamer menu showing named spaces](images/guides/menu-bar.png)
 
 ## With your keyboard
 

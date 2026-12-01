@@ -10,7 +10,7 @@ Find and move windows from the launcher, including across your spaces and displa
 
 In **Settings → Launcher**, turn on **Use a separate window management launcher** to open directly to the window list. Leave it off to use the classic launcher and its **List Windows** command.
 
-<!-- Screenshot placeholder: Window management launcher with staged actions. -->
+![Window management launcher with staged actions and Execute button](images/guides/staged-actions.png)
 
 ## Stage and execute moves
 

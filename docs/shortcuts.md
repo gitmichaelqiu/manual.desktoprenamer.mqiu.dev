@@ -6,7 +6,7 @@ icon: lucide/keyboard
 
 Make DesktopRenamer fit your hands. Open **Settings → Shortcuts**, choose a shortcut row, and record the keys you prefer. Use its reset control to return to the default.
 
-<!-- Screenshot placeholder: Shortcuts settings with shortcut recorders. -->
+![Shortcuts settings for launcher, space navigation and window movement](images/guides/shortcuts-settings.png)
 
 ## What can I assign?
 

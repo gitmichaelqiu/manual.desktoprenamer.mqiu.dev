@@ -14,11 +14,9 @@ A space is a desktop in Mission Control. Give each one a name that makes sense t
 2. Open the DesktopRenamer menu in the menu bar and choose **Rename Current Space**.
 3. Enter a name and confirm it. Names appear in the app and can also appear as [labels](labels.md).
 
-![The Rename Current Space command in an earlier version of the menu](images/guides/Rename.jpg)
+![DesktopRenamer menu showing Rename Current Space](images/guides/menu-bar.png)
 
-The menu shown is from an earlier version; the current menu contains additional commands.
-
-<!-- Screenshot placeholder: Spaces settings showing desktop names and reorder handles. -->
+![Spaces settings with named desktops and reorder handles](images/guides/spaces-settings.png)
 
 ## Change the order
 

@@ -14,8 +14,6 @@ DesktopRenamer’s widget brings your space names to your desktop or Notificatio
 
 The current widget uses the legacy SpaceAPI connection. In **Manage SpaceAPI access**, **Allow only approved apps** must be off for that connection to work. Turning it off also permits other local legacy clients to access SpaceAPI; only change it if you are comfortable with that.
 
-<!-- Screenshot placeholder: DesktopRenamer widget in multiple sizes. -->
-
 ## Change its background
 
 Edit the widget and choose a **Standard** or **Transparent** background.

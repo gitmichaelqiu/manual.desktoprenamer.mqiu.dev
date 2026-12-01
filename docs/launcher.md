@@ -8,7 +8,7 @@ The launcher puts spaces, windows, and commands within reach. Open it with your 
 
 ![DesktopRenamer launcher](images/product/launcher.png)
 
-<!-- Screenshot placeholder: Current launcher with the Actions menu open. -->
+![Launcher actions for a selected window](images/guides/launcher-actions.png)
 
 ## Find and act
 
