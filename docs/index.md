@@ -10,7 +10,7 @@ hide:
 
 DesktopRenamer helps you name, recognize, and move between your Mac’s spaces. Use this manual to get started and find the controls you need.
 
-![DesktopRenamer launcher showing spaces and commands](images/product/launcher.png)
+![DesktopRenamer launcher showing spaces and commands](images/product/launcher.webp)
 
 ## Start here
 

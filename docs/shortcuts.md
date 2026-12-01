@@ -9,7 +9,7 @@ tags:
 
 Make DesktopRenamer fit your hands. Open **Settings → Shortcuts**, choose a shortcut row, and record the keys you prefer. Use its reset control to return to the default.
 
-![Shortcuts settings for launcher, space navigation and window movement](images/guides/shortcuts-settings.png)
+![Shortcuts settings for launcher, space navigation and window movement](images/guides/shortcuts-settings.webp)
 
 ## What can I assign?
 

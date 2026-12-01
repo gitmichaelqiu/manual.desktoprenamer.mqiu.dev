@@ -9,7 +9,7 @@ tags:
 
 The DesktopRenamer menu is a quick way to switch spaces, rename the current desktop, and open the app’s controls. Click its item in the macOS menu bar to open it.
 
-![DesktopRenamer menu with the space list and commands](images/guides/menu-bar.png)
+![DesktopRenamer menu with the space list and commands](images/guides/menu-bar.webp)
 
 ## Switch or rename
 

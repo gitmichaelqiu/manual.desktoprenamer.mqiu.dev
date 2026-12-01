@@ -11,7 +11,7 @@ Space Lock helps when opening an app would otherwise take you away from the desk
 
 Choose **Lock Current Space** from the menu bar, use the launcher’s space actions, or configure **Toggle lock for current space** in **Settings → Shortcuts**. The menu also offers controls to lock or unlock all spaces. Full-screen spaces cannot be locked.
 
-![Launcher actions for unlocking a space and restoring moved windows](images/guides/space-lock-actions.png)
+![Launcher actions for unlocking a space and restoring moved windows](images/guides/space-lock-actions.webp)
 
 ## Restore moved windows
 

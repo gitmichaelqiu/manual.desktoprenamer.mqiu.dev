@@ -9,7 +9,7 @@ tags:
 
 Open DesktopRenamer’s settings from the menu bar to tune how the app behaves.
 
-![General settings and the settings sidebar](images/guides/general-settings.png)
+![General settings and the settings sidebar](images/guides/general-settings.webp)
 
 ## General
 

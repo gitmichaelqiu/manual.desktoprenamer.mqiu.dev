@@ -12,9 +12,9 @@ The launcher puts spaces, windows, and commands within reach. Open it with your 
 
 <div class="grid" markdown>
 
-[![DesktopRenamer launcher](images/product/launcher.png)](images/product/launcher.png)
+[![DesktopRenamer launcher](images/product/launcher.webp)](images/product/launcher.webp)
 
-[![Launcher actions for a selected window](images/guides/launcher-actions.png)](images/guides/launcher-actions.png)
+[![Launcher actions for a selected window](images/guides/launcher-actions.webp)](images/guides/launcher-actions.webp)
 
 </div>
 

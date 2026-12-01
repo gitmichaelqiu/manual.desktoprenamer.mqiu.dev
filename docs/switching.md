@@ -13,7 +13,7 @@ Go straight to the desktop you need, or bring your current window along for the 
 
 Click a space in the DesktopRenamer menu to switch to it. The current space is marked with a check.
 
-![DesktopRenamer menu showing named spaces](images/guides/menu-bar.png)
+![DesktopRenamer menu showing named spaces](images/guides/menu-bar.webp)
 
 ## With your keyboard
 
