@@ -1,5 +1,8 @@
 ---
 icon: lucide/hand
+tags:
+  - Spaces
+  - Trackpad
 ---
 
 # Trackpad gestures

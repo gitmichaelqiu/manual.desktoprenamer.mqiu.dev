@@ -1,5 +1,8 @@
 ---
 icon: lucide/panel-top
+tags:
+  - Menu bar
+  - Spaces
 ---
 
 # Menu bar

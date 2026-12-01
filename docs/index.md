@@ -1,5 +1,7 @@
 ---
 icon: lucide/house
+tags:
+  - Getting started
 hide:
   - toc
 ---

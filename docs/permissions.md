@@ -1,5 +1,8 @@
 ---
 icon: lucide/shield-check
+tags:
+  - Getting started
+  - Permissions
 ---
 
 # Permissions

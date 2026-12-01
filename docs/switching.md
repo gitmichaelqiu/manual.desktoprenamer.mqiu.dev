@@ -1,5 +1,8 @@
 ---
 icon: lucide/move-right
+tags:
+  - Spaces
+  - Windows
 ---
 
 # Switch spaces and move windows

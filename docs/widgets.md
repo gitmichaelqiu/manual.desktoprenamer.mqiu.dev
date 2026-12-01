@@ -1,5 +1,8 @@
 ---
 icon: lucide/panels-top-left
+tags:
+  - Widgets
+  - Integrations
 ---
 
 # Widgets

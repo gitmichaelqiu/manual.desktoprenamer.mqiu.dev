@@ -1,5 +1,8 @@
 ---
 icon: lucide/rocket
+tags:
+  - Getting started
+  - Installation
 ---
 
 # Get started

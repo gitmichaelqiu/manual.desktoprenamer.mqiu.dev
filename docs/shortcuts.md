@@ -1,5 +1,8 @@
 ---
 icon: lucide/keyboard
+tags:
+  - Shortcuts
+  - Settings
 ---
 
 # Keyboard shortcuts

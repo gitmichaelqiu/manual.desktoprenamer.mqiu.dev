@@ -1,5 +1,7 @@
 ---
 icon: lucide/layout-grid
+tags:
+  - Spaces
 ---
 
 # Name and organize spaces

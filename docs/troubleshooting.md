@@ -1,5 +1,7 @@
 ---
 icon: lucide/circle-help
+tags:
+  - Troubleshooting
 ---
 
 # Get help

@@ -1,5 +1,8 @@
 ---
 icon: lucide/scan-eye
+tags:
+  - Spaces
+  - Labels
 ---
 
 # See your space names

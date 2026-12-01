@@ -1,5 +1,8 @@
 ---
 icon: lucide/zap
+tags:
+  - Raycast
+  - Integrations
 ---
 
 # Use DesktopRenamer with Raycast

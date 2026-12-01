@@ -64,6 +64,8 @@ toggle.name = "Switch to system preference"
 primary = "indigo"
 accent = "indigo"
 
+[project.plugins.tags]
+
 [project.markdown_extensions]
 admonition = {}
 attr_list = {}

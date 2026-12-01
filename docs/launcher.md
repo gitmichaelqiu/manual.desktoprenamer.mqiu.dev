@@ -1,5 +1,9 @@
 ---
 icon: lucide/command
+tags:
+  - Launcher
+  - Shortcuts
+  - Spaces
 ---
 
 # Meet the launcher

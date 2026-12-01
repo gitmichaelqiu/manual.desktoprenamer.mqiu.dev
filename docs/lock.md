@@ -1,5 +1,8 @@
 ---
 icon: lucide/lock-keyhole
+tags:
+  - Spaces
+  - Windows
 ---
 
 # Keep a space in place

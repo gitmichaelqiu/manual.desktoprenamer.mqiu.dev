@@ -1,5 +1,8 @@
 ---
 icon: lucide/app-window
+tags:
+  - Windows
+  - Launcher
 ---
 
 # Manage windows
