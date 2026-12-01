@@ -8,6 +8,8 @@ Space Lock helps when opening an app would otherwise take you away from the desk
 
 Use the launcher or configure **Toggle lock for current space** in **Settings → Shortcuts**. Full-screen spaces cannot be locked.
 
+<!-- Screenshot placeholder: Current menu bar or launcher showing Space Lock controls. -->
+
 ## Restore moved windows
 
 DesktopRenamer tracks windows moved by Space Lock. Use **Restore windows moved by lock** in Shortcuts, or enable **Automatically restore windows when unlocking** in **Settings → Switch**. Restoration depends on the original windows and spaces still being available.

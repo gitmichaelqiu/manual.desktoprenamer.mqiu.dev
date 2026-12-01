@@ -8,7 +8,11 @@ Go straight to the desktop you need, or bring your current window along for the 
 
 ## From the menu bar
 
-Click a space in the DesktopRenamer menu to switch to it. Hold ++option++ while choosing a space to move the active window there.
+Click a space in the DesktopRenamer menu to switch to it. The current space is marked with a check.
+
+![A list of named spaces in an earlier version of the menu bar menu](images/guides/SwitchSpace.jpg)
+
+The menu shown is from an earlier version; the current menu contains additional commands.
 
 ## With your keyboard
 
@@ -16,6 +20,8 @@ Open **Settings → Shortcuts** to assign keys for switching to the previous, ne
 
 ## With your trackpad
 
-In **Settings → Switch**, enable the trackpad switch gesture override and choose three or four fingers. You can adjust the distance needed to trigger a switch and whether the display follows the cursor or active window.
+You can also use a three- or four-finger gesture to switch spaces. See [Trackpad gestures](gestures.md) to set it up.
 
-If the gesture conflicts with macOS, review **System Settings → Trackpad → More Gestures**. Accessibility permission is required for gesture switching and window movement.
+## Move a window along
+
+Hold ++option++ when selecting a space in the menu bar to move the active window there. For moving several windows, see [Window management](windows.md).

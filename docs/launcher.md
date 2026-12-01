@@ -8,6 +8,8 @@ The launcher puts spaces, windows, and commands within reach. Open it with your 
 
 ![DesktopRenamer launcher](images/product/launcher.png)
 
+<!-- Screenshot placeholder: Current launcher with the Actions menu open. -->
+
 ## Find and act
 
 Select a result and press ++enter++ to perform its primary action. Press ++command+k++ to see available actions for the selected item. The actions depend on what you selected; they can include moving or rearranging spaces and managing windows.

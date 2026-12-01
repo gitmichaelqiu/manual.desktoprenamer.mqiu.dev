@@ -6,6 +6,8 @@ icon: lucide/settings
 
 Open DesktopRenamer’s settings from the menu bar to tune how the app behaves.
 
+<!-- Screenshot placeholder: Current Settings window and sidebar. -->
+
 ## General
 
 Choose whether DesktopRenamer launches at login, show or customize HUD messages, manage updates, and export or import settings. You can also revisit onboarding and show demo videos in settings.
@@ -20,4 +22,4 @@ Adjust gesture switching, window movement, and Space Lock restoration in **Switc
 
 ## Widgets
 
-DesktopRenamer includes a macOS widget. Open the macOS widget gallery, find DesktopRenamer, and add an available widget to your desktop or Notification Center.
+Add a space widget to your desktop or Notification Center. See [Widgets](widgets.md).

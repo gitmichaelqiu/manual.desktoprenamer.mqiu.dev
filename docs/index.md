@@ -6,44 +6,58 @@ hide:
 
 # DesktopRenamer Manual
 
-Give your Mac spaces names, move between them with ease, and make every desktop feel like yours.
+DesktopRenamer helps you name, recognize, and move between your Mac’s spaces. Use this manual to get started and find the controls you need.
 
 ![DesktopRenamer launcher showing spaces and commands](images/product/launcher.png)
 
-## Find your way
-
-Start with a small change, or explore everything your spaces can do.
+## Start here
 
 <div class="grid cards" markdown>
 
--   :lucide-rocket: **Get started**
+-   :lucide-rocket: **Quick start**
 
-    Install DesktopRenamer, set up permissions, and name your first space.
+    Install the app, set up permissions, and name your first space.
 
     [Get started](getting-started.md)
 
--   :lucide-pencil-line: **Name your spaces**
+-   :lucide-panel-top: **Menu bar**
 
-    Turn Desktop 1 into a place with a purpose.
+    Find the controls you’ll use every day.
 
-    [Organize spaces](spaces.md)
-
--   :lucide-scan-eye: **See where you are**
-
-    Show space names in Mission Control and on your desktop.
-
-    [Explore labels](labels.md)
-
--   :lucide-command: **Find it in the launcher**
-
-    Search spaces, windows, and actions from one place.
-
-    [Meet the launcher](launcher.md)
-
--   :lucide-move-right: **Move between spaces**
-
-    Switch desktops and bring windows along with you.
-
-    [Switch and move](switching.md)
+    [Explore the menu](menu-bar.md)
 
 </div>
+
+## Explore features
+
+<div class="grid cards" markdown>
+
+-   :lucide-layout-grid: **Spaces**
+
+    Name and arrange desktops, show labels, switch spaces, or use Space Lock.
+
+    [Name and arrange spaces](spaces.md) · [Space labels](labels.md) · [Switch spaces](switching.md) · [Space Lock](lock.md)
+
+-   :lucide-command: **Launcher and windows**
+
+    Search for spaces and commands, then move or focus windows.
+
+    [Launcher](launcher.md) · [Window management](windows.md)
+
+-   :lucide-keyboard: **Customize**
+
+    Set up shortcuts, trackpad gestures, and widgets for your workflow.
+
+    [Keyboard shortcuts](shortcuts.md) · [Trackpad gestures](gestures.md) · [Widgets](widgets.md)
+
+-   :lucide-zap: **Raycast extension**
+
+    Use DesktopRenamer from Raycast.
+
+    [Connect Raycast](raycast.md)
+
+</div>
+
+## Need a hand?
+
+Visit [Troubleshooting](troubleshooting.md), or return to the [DesktopRenamer website](https://desktoprenamer.mqiu.dev/).

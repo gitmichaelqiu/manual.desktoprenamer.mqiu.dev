@@ -5,12 +5,33 @@ site_url = "https://manual.desktoprenamer.mqiu.dev/"
 site_author = "Michael Yicheng Qiu"
 copyright = "Copyright &copy; 2026 Michael Y. Qiu"
 nav = [
-  { "Welcome" = "index.md" },
-  { "Get started" = [ { "Installation" = "getting-started.md" }, { "Permissions" = "permissions.md" } ] },
-  { "Your spaces" = [ { "Name and organize" = "spaces.md" }, { "Labels" = "labels.md" }, { "Switch and move" = "switching.md" }, { "Space Lock" = "lock.md" } ] },
-  { "Launcher" = [ { "Meet the launcher" = "launcher.md" }, { "Manage windows" = "windows.md" } ] },
-  { "Make it yours" = [ { "Keyboard shortcuts" = "shortcuts.md" }, { "Settings and widgets" = "settings.md" }, { "Raycast" = "raycast.md" } ] },
-  { "Get help" = "troubleshooting.md" },
+  { "DesktopRenamer website" = "https://desktoprenamer.mqiu.dev/" },
+  { "Manual home" = "index.md" },
+  { "Getting started" = [
+    { "Quick start" = "getting-started.md" },
+    { "Permissions" = "permissions.md" },
+    { "Menu bar" = "menu-bar.md" },
+  ] },
+  { "Spaces" = [
+    { "Name and arrange spaces" = "spaces.md" },
+    { "Space labels" = "labels.md" },
+    { "Switch spaces" = "switching.md" },
+    { "Trackpad gestures" = "gestures.md" },
+    { "Space Lock" = "lock.md" },
+  ] },
+  { "Launcher and windows" = [
+    { "Launcher" = "launcher.md" },
+    { "Window management" = "windows.md" },
+  ] },
+  { "Customize" = [
+    { "Keyboard shortcuts" = "shortcuts.md" },
+    { "Widgets" = "widgets.md" },
+    { "Settings" = "settings.md" },
+  ] },
+  { "More" = [
+    { "Raycast extension" = "raycast.md" },
+    { "Troubleshooting" = "troubleshooting.md" },
+  ] },
 ]
 extra_css = ["stylesheets/desktop-renamer.css", "stylesheets/theme-override.css"]
 
