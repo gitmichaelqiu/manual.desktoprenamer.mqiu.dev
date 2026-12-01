@@ -15,6 +15,10 @@ Use DesktopRenamer’s gesture override to switch spaces with a three- or four-f
 
 ![Switch settings showing gesture type and switch distance](images/guides/switch-settings.png)
 
+## Move a window with a gesture
+
+When the override is enabled, **Settings → Switch → Move window when holding Option** lets you hold ++option++ during the gesture to move a window. Window movement needs Accessibility and Screen Recording permission. If a particular app’s window is difficult to grab, adjust the grab offsets or add an app exception in **Settings → Switch**.
+
 ## Choose a display
 
 Under **Switch display with**, choose **Cursor** to follow the display under your pointer or **Active Window** to use the display of the active window.

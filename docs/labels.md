@@ -20,4 +20,6 @@ Active labels identify the space you are using. In **Settings → Labels → Act
 
 ![Settings for preview labels and active space labels](images/guides/labels-settings.png)
 
+Each label section has separate font and window size controls. You can hide preview labels while switching spaces and, where available, turn off Liquid Glass effects independently for preview and active labels. The menu bar and launcher also provide label toggles.
+
 If labels look out of date after changing displays or full-screen apps, choose **Reload Space Labels** from the menu bar.

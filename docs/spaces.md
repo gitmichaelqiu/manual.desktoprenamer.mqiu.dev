@@ -22,6 +22,10 @@ Open **Settings → Spaces** and drag a desktop row to a new position. You can a
 
 ![Spaces settings with named desktops and reorder handles](images/guides/spaces-settings.png)
 
+## Keep full-screen spaces nearby
+
+Turn on **Keep full-screen spaces next to source desktop** in **Settings → Spaces** to let DesktopRenamer try to place a newly opened full-screen space next to the desktop it came from. macOS may take a moment to finish the transition.
+
 !!! tip "A note about full-screen apps"
     A full-screen app has its own space. Its name comes from the app, so it cannot be renamed or locked like a regular desktop. You can still rearrange it from the launcher.
 
