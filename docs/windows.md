@@ -19,3 +19,18 @@ In the separate window management launcher, select a window and open **Move to�
 Pending windows appear together at the top. Select a staged window and press ++enter++ to remove it from the pending list. Focus is unavailable while actions are pending; when none are pending, ++enter++ focuses the selected window.
 
 Full-screen windows may take longer to move because macOS manages them differently.
+
+## Window actions
+
+Select a window and press ++command+k++ to see its available actions, including **Move to…**, close, minimize or unminimize, hide or unhide, enter or exit full screen, and quit the app. Availability depends on the window’s state. You can also right-click a window row.
+
+| Shortcut | Window action |
+| --- | --- |
+| ++command+t++ | Choose a destination with **Move to…** |
+| ++control+shift+w++ | Close the window |
+| ++control+shift+m++ | Minimize or unminimize |
+| ++control+shift+h++ | Hide or unhide the app |
+| ++control+shift+f++ | Enter or exit full screen |
+| ++control+shift+q++ | Quit the app |
+
+In the classic **List Windows** command, actions run immediately and ++command+shift+t++ moves the selected window to the current desktop. In the separate window-management launcher, actions are staged and applied with **Execute**. The classic **Manage Windows** command also stages actions for batch execution. Check the launcher’s Actions menu for the choices available in your current context.

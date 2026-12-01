@@ -18,16 +18,39 @@ The launcher shows spaces and commands; the Actions menu shows what you can do w
 
 ## Find and act
 
-Select a result and press ++enter++ to perform its primary action. Press ++command+k++ to see available actions for the selected item. The actions depend on what you selected; they can include moving or rearranging spaces and managing windows.
+Type to filter the command or item list, use ++arrow-up++ and ++arrow-down++ to select a result, and press ++enter++ to perform its primary action. In a space or window list, press ++command+k++ to see actions for the selected item. You can also right-click a row to open its actions. The available actions depend on the item and launcher mode.
+
+Hold ++command++ to reveal numbered choices, then press ++command+1++ through ++command+9++ to run a visible choice. This also works in action and destination menus.
 
 | Key | In the launcher |
 | --- | --- |
 | ++arrow-up++ / ++arrow-down++ | Move through results |
 | ++enter++ | Perform the selected action |
-| ++command+k++ | Open actions |
+| ++tab++ | Move focus between the main list and space bar, when available |
+| ++command+k++ | Open actions for a selected space or window |
 | ++command+shift+k++ | Open launcher options |
-| ++escape++ | Close or go back |
+| ++command+comma++ | Open General settings |
+| ++command+shift+comma++ | Open Launcher settings |
+| ++escape++ | Clear the current search, go back, or close |
 
-The launcher groups spaces by display and initially shows the display under your pointer. Configure its shortcut in **Settings → Shortcuts**, and customize launcher behavior in **Settings → Launcher**.
+## The space bar
+
+The row of space names at the bottom lets you switch desktops without leaving the launcher. On the classic launcher’s main screen, or in the separate window-management launcher, press ++tab++ to focus it. Press ++tab++ again to return to the list. When the main search is empty, ++arrow-left++ or ++arrow-right++ can also focus the space bar and select the neighboring space.
+
+With the space bar focused:
+
+1. Type part of a name to filter spaces, or use ++arrow-left++ and ++arrow-right++ to choose one.
+2. Press ++enter++ to switch, or ++command+k++ to see actions for the selected space.
+3. Press ++tab++ to return to the main list. ++escape++ first clears a search, then returns focus to the list.
+
+You can click a space to switch, or hold ++option++ while clicking to move the previously active window there. Space actions include renaming, locking, restoring windows moved by lock, and rearranging; full-screen spaces offer rearrangement but cannot be renamed or locked. Use ++command+shift+arrow-left++ or ++command+shift+arrow-right++ to rearrange a selected space in the bar. The Actions menu shows other available shortcuts.
+
+## Commands and options
+
+The classic launcher includes **Switch Desktop**, **Move Window**, **List Windows**, **Manage Windows**, **Rename Current Space**, and commands to reload or toggle labels. Search for a command by name and press ++enter++ to open it or run it.
+
+Use the bottom-left options button or ++command+shift+k++ to switch launcher modes. In window-management mode, the options also include label controls. In **Settings → Launcher**, turn on **Automatically rank commands** to let usage affect the order, or turn it off and drag commands into your preferred order. The same settings page controls whether operations automatically return to the original space.
+
+The launcher groups spaces by display and initially shows the display under your pointer. Configure its shortcut in **Settings → Shortcuts**.
 
 [Manage windows in the launcher →](windows.md)
