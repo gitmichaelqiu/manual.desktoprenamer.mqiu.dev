@@ -28,7 +28,7 @@ Hold ++command++ to reveal numbered choices, then press ++command+1++ through ++
 
 | Key | In the launcher |
 | --- | --- |
-| ++arrow-up++ / ++arrow-down++ | Move through results |
+| ++arrow-up++ / ++arrow-down++ | Move through results, or switch display groups when the space bar is focused |
 | ++enter++ | Perform the selected action |
 | ++tab++ | Move focus between the main list and space bar, when available |
 | ++command+k++ | Open actions for a selected space or window |
@@ -43,9 +43,10 @@ The row of space names at the bottom lets you switch desktops without leaving th
 
 With the space bar focused:
 
-1. Type part of a name to filter spaces, or use ++arrow-left++ and ++arrow-right++ to choose one.
-2. Press ++enter++ to switch, or ++command+k++ to see actions for the selected space.
-3. Press ++tab++ to return to the main list. ++escape++ first clears a search, then returns focus to the list.
+1. Press ++arrow-up++ or ++arrow-down++ to move between display groups. The active space on the selected display is selected.
+2. Type part of a name to filter spaces, or use ++arrow-left++ and ++arrow-right++ to choose one.
+3. Press ++enter++ to switch, or ++command+k++ to see actions for the selected space.
+4. Press ++tab++ to return to the main list. ++escape++ first clears a search, then returns focus to the list.
 
 You can click a space to switch, or hold ++option++ while clicking to move the previously active window there. Space actions include renaming, locking, restoring windows moved by lock, and rearranging; full-screen spaces offer rearrangement but cannot be renamed or locked. Use ++command+shift+arrow-left++ or ++command+shift+arrow-right++ to rearrange a selected space in the bar. The Actions menu shows other available shortcuts.
 
@@ -55,6 +56,6 @@ The classic launcher includes **Switch Desktop**, **Move Window**, **List Window
 
 Use the bottom-left options button or ++command+shift+k++ to switch launcher modes. In window-management mode, the options also include label controls. In **Settings → Launcher**, turn on **Automatically rank commands** to let usage affect the order, or turn it off and drag commands into your preferred order. The same settings page controls whether operations automatically return to the original space.
 
-The launcher groups spaces by display and initially shows the display under your pointer. Configure its shortcut in **Settings → Shortcuts**.
+The launcher groups spaces by display and initially shows the display under your pointer. With the space bar focused, use ++arrow-up++ and ++arrow-down++ to move between displays. Configure the launcher shortcut in **Settings → Shortcuts**.
 
 [Manage windows in the launcher →](windows.md)
