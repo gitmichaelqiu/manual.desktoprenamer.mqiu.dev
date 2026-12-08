@@ -25,7 +25,7 @@ Use **Export Settings** to save a settings file and **Import Settings** to load 
 
 ## Spaces and labels
 
-Arrange desktops in **Spaces**. In **Labels**, customize preview and active space labels. See [Name and organize spaces](spaces.md) and [Labels](labels.md).
+Arrange desktops in **Spaces**. Under **Display Arrangement**, choose **Automatic** to order display groups by screen row from top to bottom, then left to right, or choose **Custom** and drag connected displays into your preferred order. Custom order is retained while a display is disconnected; newly recognized displays are added at the end. In **Labels**, customize preview and active space labels. See [Name and organize spaces](spaces.md), [Launcher](launcher.md), and [Labels](labels.md).
 
 ## Switch and launcher
 

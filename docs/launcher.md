@@ -41,7 +41,7 @@ Hold ++command++ to reveal numbered choices, then press ++command+1++ through ++
 
 The row of space names at the bottom lets you switch desktops without leaving the launcher. On the classic launcher’s main screen, or in the separate window-management launcher, press ++tab++ to focus it. Press ++tab++ again to return to the list. When the main search is empty, ++arrow-left++ or ++arrow-right++ can also focus the space bar and select the neighboring space.
 
-When an external display is arranged above the main display, its display group appears before the main display’s group in the vertical list.
+Display groups follow **Settings → Spaces → Display Arrangement**. **Automatic** groups screens by row, then orders rows from top to bottom and displays within each row from left to right. Choose **Custom** to drag connected displays into your preferred order. The saved order survives disconnects, and newly recognized displays are added at the end.
 
 With the space bar focused:
 
