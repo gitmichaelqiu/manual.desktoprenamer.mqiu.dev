@@ -47,6 +47,8 @@ With the space bar focused:
 2. Press ++enter++ to switch, or ++command+k++ to see actions for the selected space.
 3. Press ++tab++ to return to the main list. ++escape++ first clears a search, then returns focus to the list.
 
+Hold ++command++ to reveal numbers beside the first nine spaces on the selected display. Press ++command+1++ through ++command+9++ to switch to a numbered space, or hold ++command+option++ and press a number to move the previously active window there. Numbers follow the filtered space list from left to right.
+
 You can click a space to switch, or hold ++option++ while clicking to move the previously active window there. Space actions include renaming, locking, restoring windows moved by lock, and rearranging; full-screen spaces offer rearrangement but cannot be renamed or locked. Use ++command+shift+arrow-left++ or ++command+shift+arrow-right++ to rearrange a selected space in the bar. The Actions menu shows other available shortcuts.
 
 ## Commands and options
