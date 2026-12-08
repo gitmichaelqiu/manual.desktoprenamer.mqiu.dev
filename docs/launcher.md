@@ -41,6 +41,8 @@ Hold ++command++ to reveal numbered choices, then press ++command+1++ through ++
 
 The row of space names at the bottom lets you switch desktops without leaving the launcher. On the classic launcher’s main screen, or in the separate window-management launcher, press ++tab++ to focus it. Press ++tab++ again to return to the list. When the main search is empty, ++arrow-left++ or ++arrow-right++ can also focus the space bar and select the neighboring space.
 
+When an external display is arranged above the main display, its display group appears before the main display’s group in the vertical list.
+
 With the space bar focused:
 
 1. Type part of a name to filter spaces, or use ++arrow-left++ and ++arrow-right++ to choose one.
