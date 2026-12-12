@@ -29,9 +29,9 @@ Arrange desktops in **Spaces**. In **Labels**, customize preview and active spac
 
 ## Switch and launcher
 
-Adjust gesture switching, window movement, and Space Lock restoration in **Switch**. **Switch duration** controls the animation; set it to zero for an instant switch, or enable **Use linear animation** for evenly paced progress. The window movement controls include horizontal and vertical grab offsets, whether window operations return to the original space, and per-app exceptions, useful when a window’s draggable area needs different offsets.
+Adjust gesture switching, window movement, and Space Lock restoration in **Switch**. **Switch duration** controls the animation; set it to zero for an instant switch, or enable **Use linear animation** for evenly paced progress. The window movement controls include horizontal and vertical grab offsets and per-app exceptions, useful when a window’s draggable area needs different offsets.
 
-In **Launcher**, choose the separate window-management launcher and automatic or manual command ranking. See [Launcher](launcher.md) and [Window management](windows.md).
+In **Launcher**, choose the separate window-management launcher, whether window actions restore displays to their previous spaces, and automatic or manual command ranking. See [Launcher](launcher.md) and [Window management](windows.md).
 
 ## SpaceAPI and connected apps
 
