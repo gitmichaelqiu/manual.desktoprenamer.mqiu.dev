@@ -53,7 +53,7 @@ You can click a space to switch, or hold ++option++ while clicking to move the p
 
 The classic launcher includes **Switch Desktop**, **Move Window**, **List Windows**, **Manage Windows**, **Rename Current Space**, and commands to reload or toggle labels. Search for a command by name and press ++enter++ to open it or run it.
 
-Use the bottom-left options button or ++command+shift+k++ to switch launcher modes. In window-management mode, the options also include label controls. In **Settings → Launcher**, turn on **Automatically rank commands** to let usage affect the order, or turn it off and drag commands into your preferred order. The same settings page controls whether operations automatically return to the original space.
+Use the bottom-left options button or ++command+shift+k++ to switch launcher modes. In window-management mode, the options also include label controls. With **Use a separate window management launcher** enabled, turn on **Automatically rank commands** to let usage affect the order, or turn it off and drag commands into your preferred order. The same settings page controls whether operations automatically return to the original space.
 
 The launcher groups spaces by display and initially shows the display under your pointer. Configure its shortcut in **Settings → Shortcuts**.
 
