@@ -43,6 +43,8 @@ The row of space names at the bottom lets you switch desktops without leaving th
 
 Display groups follow **Settings → Spaces → Display Arrangement**. **Automatic** groups screens by row, then orders rows from top to bottom and displays within each row from left to right. Choose **Custom** to drag connected displays into your preferred order. The saved order survives disconnects, and newly recognized displays are added at the end.
 
+With **Custom** active and the space bar focused, press ++command+shift+arrow-up++ or ++command+shift+arrow-down++ to move the selected display one place. A brief preview shows the displays in order with each display’s spaces. Hold ++command++ briefly to keep the full display arrangement visible. The current display stays at the space bar while the other display lists appear around it.
+
 With the space bar focused:
 
 1. Press ++arrow-up++ or ++arrow-down++ to move between display groups. The active space on the selected display is selected.
