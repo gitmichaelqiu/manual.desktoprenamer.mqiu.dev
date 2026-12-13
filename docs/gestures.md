@@ -26,6 +26,8 @@ When the override is enabled, **Settings → Switch → Move window when holding
 
 Under **Switch display with**, choose **Cursor** to follow the display under your pointer or **Active Window** to use the display of the active window.
 
+When the settings row has enough room, these two-choice settings appear as tabs. In narrower layouts, they remain menus.
+
 ## Resolve gesture conflicts
 
 If macOS and DesktopRenamer respond to the same gesture, check **System Settings → Trackpad → More Gestures** and choose a different gesture or disable the matching macOS gesture. With three fingers selected in DesktopRenamer, four fingers can still trigger the native swipe.
