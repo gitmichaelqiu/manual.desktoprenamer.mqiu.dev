@@ -60,7 +60,7 @@ You can click a space to switch, or hold ++option++ while clicking to move the p
 
 The classic launcher includes **Switch Desktop**, **Move Window**, **List Windows**, **Manage Windows**, **Rename Current Space**, and commands to reload or toggle labels. Search for a command by name and press ++enter++ to open it or run it.
 
-Use the bottom-left options button or ++command+shift+k++ to switch launcher modes. In window-management mode, the options also include label controls. In **Settings → Launcher**, choose whether window actions restore displays to their previous spaces. This does not affect Option-drag movement or regular space switching. With **Use a separate window management launcher** enabled, turn on **Automatically rank commands** to let usage affect the order, or turn it off and drag commands into your preferred order.
+Use the bottom-left options button or ++command+shift+k++ to switch launcher modes. In window-management mode, the options also include label controls. In **Settings → Launcher**, choose whether window actions restore displays to their previous spaces. This does not affect Option-drag movement or regular space switching. Turn on **Show source space in Move to menu** to include a window's current Space among its move destinations; this option is off by default. With **Use a separate window management launcher** enabled, turn on **Automatically rank commands** to let usage affect the order, or turn it off and drag commands into your preferred order.
 
 The launcher groups spaces by display and initially shows the display under your pointer. With the space bar focused, use ++arrow-up++ and ++arrow-down++ to move between displays. Configure the launcher shortcut in **Settings → Shortcuts**.
 
